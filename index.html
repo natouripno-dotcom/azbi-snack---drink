@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZBI SNACK & DRINK - Enaknya Ga Abis-abis</title>
+    <!-- Font Awesome untuk Icon Sosmed -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #8B0000; /* Merah tua sesuai BANNER 2m x 1m.jpg */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: #a30000;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            overflow: hidden;
+            border: 3px solid #ffcc00; /* Aksen kuning emas */
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .banner-img {
+            width: 100%;
+            height: auto;
+            border-bottom: 3px solid #ffcc00;
+        }
+
+        .profile-section {
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 26px;
+            font-weight: bold;
+            color: #ffcc00;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            font-style: italic;
+            font-size: 16px;
+            color: #fff;
+            margin-bottom: 20px;
+            background: #cc0000;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 15px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            color: #ffcc00;
+            margin: 15px 0 10px 0;
+            text-align: left;
+            padding: 0 25px;
+            font-weight: bold;
+            border-left: 4px solid #ffcc00;
+            margin-left: 25px;
+        }
+
+        .links-container {
+            padding: 0 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: #ffffff;
+            color: #8B0000;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-link:hover {
+            background-color: #ffcc00;
+            color: #8B0000;
+            transform: translateY(-2px);
+        }
+
+        /* Variasi Tombol Khusus WA */
+        .btn-wa {
+            background-color: #25D366;
+            color: white;
+        }
+        .btn-wa:hover {
+            background-color: #20ba5a;
+            color: white;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #ffbbbb;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Banner Utama (Pastikan file BANNER 2m x 1m.jpg berada di folder yang sama) -->
+        <img src="BANNER 2m x 1m.jpg" alt="AZBI SNACK & DRINK Banner" class="banner-img">
+
+        <div class="profile-section">
+            <h1 class="title">AZBI SNACK & DRINK</h1>
+            <p class="tagline">"Enaknya Ga Abis-abis."</p>
+        </div>
+
+        <!-- Bagian Hubungi / Pesan Antar -->
+        <div class="section-title">Pesan Antar / Hubungi:</div>
+        <div class="links-container">
+            <!-- Link WhatsApp Otomatis ke Nomor di Banner -->
+            <a href="https://wa.me/628886375466?text=Halo%20Azbi%20Snack%20%26%20Drink,%20saya%20mau%20pesan" target="_blank" class="btn-link btn-wa">
+                <i class="fab fa-whatsapp fa-lg"></i> WhatsApp (0888-6375-466)
+            </a>
+            <a href="https://wa.me/6282319859880?text=Halo%20Azbi%20Snack%20%26%20Drink,%20saya%20mau%20pesan" target="_blank" class="btn-link btn-wa">
+                <i class="fab fa-whatsapp fa-lg"></i> WhatsApp (0823-1985-9880)
+            </a>
+        </div>
+
+        <!-- Bagian Sosial Media & Lokasi -->
+        <div class="section-title">Ikuti & Temukan Kami:</div>
+        <div class="links-container">
+            <!-- SILAHKAN GANTI TANDA # DENGAN LINK SOSMED ANDA YANG SEBENARNYA -->
+            <a href="https://maps.app.goo.gl/YYUD7dwDX2cusARB7" target="_blank" class="btn-link">
+                <i class="fas fa-map-marker-alt" style="color: #EA4335;"></i> Google Maps (Lokasi Warung)
+            </a>
+            <a href="#" target="_blank" class="btn-link">
+                <i class="fab fa-instagram" style="color: #E1306C;"></i> Instagram
+            </a>
+            <a href="#" target="_blank" class="btn-link">
+                <i class="fab fa-tiktok" style="color: #000000;"></i> TikTok
+            </a>
+            <a href="#" target="_blank" class="btn-link">
+                <i class="fab fa-facebook" style="color: #1877F2;"></i> Facebook
+            </a>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 AZBI SNACK & DRINK. All Rights Reserved.
+        </div>
+    </div>
+
+</body>
+</html>
